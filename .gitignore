@@ -1,0 +1,14 @@
+# Odoo files
+*.log
+*.pyc
+__pycache__/
+*.swp
+
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Env
+.env
