@@ -1,5 +1,5 @@
 # Abaikan file sensitif dan cache
-config/odoo.conf
+/config/odoo.conf
 .env
 __pycache__/
 *.pyc
