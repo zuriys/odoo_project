@@ -11,6 +11,7 @@ services:
       - odoo-web-data:/var/lib/odoo
       - ./config:/etc/odoo  # Pastikan folder config ada, kalau tidak akan error
       - ./addons:/mnt/extra-addons  # Pastikan folder addons ada
+      - ./var/lib/odoo:/var/lib/odoo
 
     environment:
       - HOST=db

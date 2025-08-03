@@ -1,14 +1,24 @@
-# Odoo files
-*.log
-*.pyc
+# Abaikan file sensitif dan cache
+config/odoo.conf
+.env
 __pycache__/
-*.swp
+*.pyc
+*.log
 
+# Abaikan volume data
+odoo-web-data/
+odoo-db-data/
 
-# IDE/editor
+# Abaikan folder sistem atau IDE
 .vscode/
 .idea/
-*.code-workspace
 
-# Env
-.env
+
+
+
+
+
+
+
+
+
