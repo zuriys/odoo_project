@@ -13,7 +13,7 @@ Ini adalah project kustomisasi dan pengembangan sistem invoice otomatis mengguna
 3. Akses via `localhost:8069`
 
 ## Akses database
-1. Ketika anda mengkases port , maka akan dibawa kearah pembuatan akun dan database baru. 
+1. Ketika anda mengkases port , maka akan dibawa kearah pembuatan akun dan database baru. (http://localhost:8069/web/database/manager)
 2. Isi form dan create database (jika anda baru)
 3. Jika sebelumnya anda sudah pernah membuat akun odoo dan database, maka migrate data dengan cara pilih "restore database"
 4. Siapkan Master_admin (dari pembuat akun / database)
